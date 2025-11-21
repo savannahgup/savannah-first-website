@@ -67,6 +67,8 @@ SSH keys are like a special password that connects your computer to GitHub secur
 #### 4.1: Navigate to SSH directory
 
 ```bash
+cd ~
+mkdir .ssh
 cd ~/.ssh
 ```
 
